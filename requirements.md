@@ -1,0 +1,7 @@
+# Bondiva Website Requirements
+
+Bondiva is presented as a mobile-first platform for real-time private chat, HD audio calling, and video calling. The copy must remain about communication and must not use dating wording. Explanatory copy should make the product and its three conversation modes easy to understand without inventing audience metrics, language coverage, release dates, or app-store availability.
+
+The responsive single-page landing site preserves the supplied logo and combines a distinctive video-call phone hero with visible audio/video calling cues, a real-time calling features section, a Bondiva-specific product-story section, a three-step how-it-works section beside Quick-Connect Studio, a four-card mobile app showcase, trust-and-safety messaging, helpful FAQs, a final connection invitation, and a footer with the brand tagline, release-update signup, copyright, and policy links. Use the brand's plum, magenta, coral-rose, and warm pearl/blush colors with varied visual treatments between sections.
+
+The interface must reflow cleanly on desktop and mobile, use accessible semantic structure and visible focus states, support reduced-motion preferences, and provide clear feedback for interactive demo controls and the email signup. FAQs describe the product and conversation modes without asserting unverified support details. The website preview is a marketing-site implementation; live communications, authentication, signup delivery, app download links, and production policy endpoints are not integrated unless separately configured.
