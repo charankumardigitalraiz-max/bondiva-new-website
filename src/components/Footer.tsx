@@ -159,7 +159,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
       </div>
 
       <div className="relative mx-auto mt-12 flex max-w-[1160px] flex-col items-start justify-between gap-3 border-t border-white/15 px-8 pt-6 text-xs text-[#bba6b6] sm:flex-row sm:items-center">
-        <p>© {new Date().getFullYear()} Bondiva · ZUNO TEK SOLUTIONS PRIVATE LIMITED</p>
+        <p>© 2027 Bondiva · ZUNO TEK SOLUTIONS PRIVATE LIMITED</p>
         <p>Audio &amp; video calls available in the mobile app only · 18+</p>
       </div>
     </footer>
